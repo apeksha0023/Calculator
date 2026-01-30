@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compact Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <input type="text" id="input" placeholder="0" disabled />
+    </div>
+
+    <div class="buttons">
+      <button class="side button" data-number="(">(</button>
+      <button class="side button" data-number=")">)</button>
+      <button class="operation button" id="clear" data-number="AC">AC</button>
+      <button class="operation button" id="erase" data-number="DEL">DEL</button>
+
+      <button class="side button" data-number="√(">√</button>
+      <button class="side button" data-number="∛(">∛</button>
+      <button class="side button" data-number="^2">x²</button>
+      <button class="side button" data-number="^3">x³</button>
+
+      <button class="digit button" data-number="7">7</button>
+      <button class="digit button" data-number="8">8</button>
+      <button class="digit button" data-number="9">9</button>
+      <button class="operation button" data-number="/">÷</button>
+
+      <button class="digit button" data-number="4">4</button>
+      <button class="digit button" data-number="5">5</button>
+      <button class="digit button" data-number="6">6</button>
+      <button class="operation button" data-number="*">×</button>
+
+      <button class="digit button" data-number="1">1</button>
+      <button class="digit button" data-number="2">2</button>
+      <button class="digit button" data-number="3">3</button>
+      <button class="operation button" data-number="-">−</button>
+
+      <button class="digit button" id="zero" data-number="0">0</button>
+      <button class="digit button" data-number=".">.</button>
+      <button class="operation button" data-number="+">+</button>
+      <button class="equal button" id="equal">=</button>
+
+      <button class="side button" data-number="sin(">sin</button>
+      <button class="side button" data-number="cos(">cos</button>
+      <button class="side button" data-number="tan(">tan</button>
+      <button class="side button" data-number="!">!</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
